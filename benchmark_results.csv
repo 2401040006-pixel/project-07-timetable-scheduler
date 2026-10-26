@@ -1,0 +1,9 @@
+﻿instance,strategy,mean_runtime_ms,mean_nodes,validity,correct
+feasible,naive,0.25888001546263695,82,PASS,True
+feasible,heuristic,16.78867997834459,16,PASS,True
+restricted_rooms,naive,0.1784800086170435,82,PASS,True
+restricted_rooms,heuristic,11.77396000130102,16,PASS,True
+extra_lecturer,naive,0.3926799981854856,82,PASS,True
+extra_lecturer,heuristic,31.828779994975775,16,PASS,True
+unsat,naive,0.35409998381510377,20,N/A (no assignment),True
+unsat,heuristic,1.1367399827577174,4,N/A (no assignment),True
