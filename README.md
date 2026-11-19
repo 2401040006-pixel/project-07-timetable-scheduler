@@ -40,8 +40,21 @@ project-07-timetable/
 └── requirements.txt                       # Pinned Python package dependencies (including streamlit)
 ```
 
-### Starter Infrastructure vs. Student Implementation
-The module `starter/loaders.py` provides candidate domain generation (`candidate_domain`) and hard constraint verification (`validate_assignment`). The module `starter/app.py` renders interactive weekly schedule grids. Students implement the core search solver in `starter/student_core.py`, specifically: backtracking search (`solve_csp(instance, strategy)`) supporting both naive and heuristic ordering, and optional soft constraint evaluation (`soft_constraint_score`). Commercial or third-party CSP solvers (e.g., `python-constraint`, OR-Tools) and Large Language Model (LLM) APIs are strictly forbidden.
+
+### Implemented System
+
+The project includes a complete CSP-based university timetable scheduler.
+
+- `starter/loaders.py`: Generates candidate domains and validates hard constraints.
+- `starter/student_core.py`: Implements two search strategies:
+  - Naive chronological Backtracking.
+  - Heuristic search using Minimum Remaining Values (MRV) and Forward Checking.
+- `starter/app.py`: Provides an interactive Streamlit dashboard for timetable visualization, algorithm selection, constraint monitoring, and unsatisfiability diagnostics.
+- `benchmark.py`: Runs comparative experiments on all four provided instances.
+- `tests/`: Contains automated tests for the implemented system.
+
+The implementation uses custom CSP search algorithms and does not rely on commercial CSP solvers or LLM APIs.
+
 
 ### Installation and Execution
 ```bash

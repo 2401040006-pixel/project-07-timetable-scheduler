@@ -1,9 +1,9 @@
-﻿instance,strategy,mean_runtime_ms,mean_nodes,validity,correct
-feasible,naive,0.25888001546263695,82,PASS,True
-feasible,heuristic,16.78867997834459,16,PASS,True
-restricted_rooms,naive,0.1784800086170435,82,PASS,True
-restricted_rooms,heuristic,11.77396000130102,16,PASS,True
-extra_lecturer,naive,0.3926799981854856,82,PASS,True
-extra_lecturer,heuristic,31.828779994975775,16,PASS,True
-unsat,naive,0.35409998381510377,20,N/A (no assignment),True
-unsat,heuristic,1.1367399827577174,4,N/A (no assignment),True
+﻿instance,strategy,mean_runtime_ms,std_runtime_ms,mean_nodes,speedup_naive_over_heuristic,node_reduction_percent,validity,correct
+feasible,naive,0.23194998890782395,0.021758053856711933,79,0.008400839866801572,79.74683544303798,PASS,True
+feasible,heuristic,27.610333322081715,15.050344413551333,16,0.008400839866801572,79.74683544303798,PASS,True
+restricted_rooms,naive,0.19943666799614826,0.06621850251632093,79,0.020095953948764973,79.74683544303798,PASS,True
+restricted_rooms,heuristic,9.924219994960973,1.3403746137186547,16,0.020095953948764973,79.74683544303798,PASS,True
+extra_lecturer,naive,0.26647332900514203,0.08017975776836063,79,0.012756587241237792,79.74683544303798,PASS,True
+extra_lecturer,heuristic,20.889076675909262,1.5308619411211717,16,0.012756587241237792,79.74683544303798,PASS,True
+unsat,naive,0.1779800009292861,0.035910096150097465,20,0.1962076950805481,80.0,N/A (no assignment),True
+unsat,heuristic,0.9071000036783516,0.2847297452929065,4,0.1962076950805481,80.0,N/A (no assignment),True

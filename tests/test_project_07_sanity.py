@@ -137,13 +137,19 @@ def test_validate_assignment_flags_lecturer_double_booking():
     assert violations
 
 
-def test_solve_csp_is_not_implemented():
+def test_solve_csp_returns_valid_assignment():
     instance = loaders.load_instance(DATA_DIR / "instance_feasible")
-    with pytest.raises(NotImplementedError):
-        student_core.solve_csp(instance)
+
+    solution = student_core.solve_csp(instance, strategy="naive")
+
+    assert solution is not None
+    is_valid, violations = loaders.validate_assignment(instance, solution)
+    assert is_valid, violations
 
 
-def test_soft_constraint_score_is_not_implemented():
+def test_soft_constraint_score_returns_zero():
     instance = loaders.load_instance(DATA_DIR / "instance_feasible")
-    with pytest.raises(NotImplementedError):
-        student_core.soft_constraint_score(instance, {})
+
+    score = student_core.soft_constraint_score(instance, {})
+
+    assert score == 0.0
