@@ -1,4 +1,4 @@
-"""Data loaders and hard-constraint validation for Project 07 (timetable CSP).
+﻿"""Data loaders and hard-constraint validation for Project 07 (timetable CSP).
 
 This module is **infrastructure only**. It:
 
@@ -206,7 +206,7 @@ def candidate_domain(course: dict, instance: dict) -> List[Choice]:
                 continue
             if room["capacity"] < course["min_capacity"]:
                 continue
-            for slot_id in lecturer["available_slots"] & room["available_slots"]:
+            for slot_id in sorted(lecturer["available_slots"] & room["available_slots"]):
                 domain.append((lecturer_id, room_id, slot_id))
     return domain
 
@@ -295,3 +295,4 @@ def validate_assignment(
                     )
 
     return (len(violations) == 0, violations)
+

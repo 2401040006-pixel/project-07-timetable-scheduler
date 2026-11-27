@@ -8,7 +8,7 @@ from pathlib import Path
 import sys
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-PROJECT_DIR = Path(__file__).resolve().parents[1]
+PROJECT_DIR = SCRIPT_DIR
 STARTER_DIR = PROJECT_DIR / "starter"
 DATA_DIR = PROJECT_DIR / "data"
 
