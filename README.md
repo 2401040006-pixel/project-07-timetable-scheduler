@@ -57,13 +57,16 @@ The implementation uses custom CSP search algorithms and does not rely on commer
 
 
 ### Installation and Execution
-```bash
-python3.11 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run starter/app.py
+The project was tested with Python 3.12.10.
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python benchmark.py --repeats 30
+python -m pytest -q
+python -m streamlit run starter/app.py
 ```
-
+The benchmark evaluates both search strategies across all four problem instances and saves the results to benchmark_results.csv.
 ---
 
 ## 3. Requirements & Deliverables
