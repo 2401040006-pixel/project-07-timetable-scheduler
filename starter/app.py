@@ -57,8 +57,19 @@ st.markdown(
     .metric-note { color: #8995a5; font-size: .73rem; margin-top: .1rem; }
     .schedule-card {
         border-radius: 10px; padding: 9px 10px; margin: 5px 0;
-        border-left: 4px solid var(--accent); background: var(--tint);
         min-height: 82px; color: #203047; font-size: .78rem;
+    }
+    .schedule-card.lecturer-card {
+        background-color: #DBEAFE !important;
+        border-left: 4px solid #2563EB !important;
+    }
+    .schedule-card.room-card {
+        background-color: #FCE7F3 !important;
+        border-left: 4px solid #DB2777 !important;
+    }
+    .schedule-card.cohort-card {
+        background-color: #DCFCE7 !important;
+        border-left: 4px solid #16A34A !important;
     }
     .schedule-id { font-weight: 800; font-size: .82rem; }
     .schedule-name { font-weight: 650; margin: 2px 0 5px; }
@@ -522,7 +533,7 @@ with tab_calendar:
             for cid, course, lecturer_id, room_id, slot, color_key in entries:
                 tint, accent = make_color(color_key, color_by)
                 card = f"""
-                <div class="schedule-card" style="--tint:{tint};--accent:{accent}">
+                <div class="schedule-card {color_by.lower()}-card">
                   <div class="schedule-id">{safe_text(cid)}</div>
                   <div class="schedule-name">{safe_text(course['course_name'])}</div>
                   <div class="schedule-meta">
